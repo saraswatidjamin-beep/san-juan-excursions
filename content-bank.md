@@ -216,7 +216,7 @@ knowledge:
     - topic: el-yunque
       fact: "El Yunque is the only tropical rainforest in the U.S. National Forest system, located about 45 minutes east of San Juan."
     - topic: el-yunque
-      fact: "Since 2021, the USDA Forest Service requires timed reservations ($2 per vehicle) to enter the main recreation corridor along PR-191. Reservations open 30 days in advance and sell out fast."
+      fact: "Entry to the PR-191 recreational corridor is free and no reservation is required; hours are 8:00 a.m. to 5:00 p.m. and capacity is managed for parking (USFS El Yunque Current Conditions page, last updated 2 December 2026, checked 8 December 2026)."
     - topic: el-yunque
       fact: "Most waterslide tours operate on PRIVATE LAND outside the national forest boundary — they don't require USDA reservations. Standard hike tours enter the national forest proper."
     - topic: el-yunque

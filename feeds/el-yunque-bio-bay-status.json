@@ -1,0 +1,172 @@
+{
+  "attribution": "US Forest Service, Recreation.gov, Puerto Rico DRNA; lunar phases computed locally (Meeus)",
+  "checked_at": "2026-12-08T15:18:03+00:00",
+  "date_modified": "2026-12-08T15:18:03+00:00",
+  "items": [
+    {
+      "extra": {},
+      "key": "mt-britton-tower-closure",
+      "label": "Mt. Britton Tower Closure",
+      "source_updated": "2026-11-09",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/mt-britton-tower-closure",
+      "status": "listed_alert",
+      "status_text_original": "The uppermost section of the Mt. Britton Trail that leads to the Mt. Britton tower will be closed. The Mt. Britton trailhead can still be used to access the structure at El Yunque Peak during the closure.Cierre de la Torre del Monte BrittonEl segmento superior de la vereda Monte Britton que conduce…"
+    },
+    {
+      "extra": {},
+      "key": "mt-britton-spur-and-upper-el-yunque-trail-closures",
+      "label": "Mt. Britton Spur and Upper El Yunque Trail Closures",
+      "source_updated": "2026-11-06",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/mt-britton-spur-and-upper-el-yunque-trail-closures",
+      "status": "listed_alert",
+      "status_text_original": "Trails leading up to the summit of Los Picachos will be closed through April 2027 to make trail improvements on the El Yunque Trail. The closure will occur in parts, starting with the Mt. Britton Spur, which connects Forest Service Road 10 to the El Yunque Trail. Starting in December, the closure…"
+    },
+    {
+      "extra": {},
+      "key": "palo-colorado-upper-parking-lot-closure",
+      "label": "Palo Colorado Upper Parking Lot Closure",
+      "source_updated": "2026-11-02",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/palo-colorado-upper-parking-lot-closure",
+      "status": "listed_alert",
+      "status_text_original": "Palo Colorado Upper Parking Lot will be closed for maintenance and improvements from November 2, 2026 through November 13, 2026. Followed by a second closure from November 19, 2026 until further notice.Cierre del estacionamiento superior de Palo Colorado El estacionamiento superior de Palo…"
+    },
+    {
+      "extra": {},
+      "key": "risks-using-unauthorized-transport",
+      "label": "Risks of using unauthorized transport",
+      "source_updated": "2024-12-26",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/risks-using-unauthorized-transport",
+      "status": "listed_alert",
+      "status_text_original": "El Yunque National Forest's recreational corridor and El Portal visitor center are not pick-up points for rideshare mobile apps. Users can mark both locations when requesting service, but the app does not allow visitors to be picked up at these points."
+    },
+    {
+      "extra": {},
+      "key": "forest-trails-status",
+      "label": "Forest trails status",
+      "source_updated": "2023-03-15",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/forest-trails-status",
+      "status": "listed_alert",
+      "status_text_original": "The following trails remain closed:La Mina TrailBig Tree TrailUpper El Yunque Trail Upper Mt. Britton Trail Mt. Britton Spur"
+    },
+    {
+      "extra": {},
+      "key": "closed-part-el-yunque-trail-el-yunque-peak",
+      "label": "Closed part of El Yunque trail to El Yunque Peak",
+      "source_updated": "2022-02-14",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/closed-part-el-yunque-trail-el-yunque-peak",
+      "status": "listed_alert",
+      "status_text_original": "A section of El Yunque trail remains closed due to damage to a retaining wall that represents a health and safety risk for visitors. Specifically, the closed section begins at the El Yunque Trail junction with Los Picachos, and extends north to the exit point, on Forest Service Road #10 (near El…"
+    },
+    {
+      "extra": {},
+      "key": "currently-no-camping-available",
+      "label": "Currently No Camping Available",
+      "source_updated": "2019-05-23",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/currently-no-camping-available",
+      "status": "listed_alert",
+      "status_text_original": "Dispersed camping sites in El Yunque are currently not available until further notice."
+    },
+    {
+      "extra": {
+        "hours": "8:00 a.m. to 5:00 p.m"
+      },
+      "key": "corridor",
+      "label": "El Yunque PR-191 corridor",
+      "source_updated": "December 2, 2026",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/conditions",
+      "status": "no_reservation",
+      "status_text_original": "Entrance to the El Yunque National Forest recreational corridor on PR 191 North in Río Grande is free and no reservations are required."
+    },
+    {
+      "extra": {},
+      "key": "facility-300017",
+      "label": "Recreation.gov facility 300017",
+      "source_updated": null,
+      "source_url": "https://www.recreation.gov/api/ticket/facility/300017",
+      "status": "inactive",
+      "status_text_original": "facility id 300017 is not active"
+    },
+    {
+      "extra": {},
+      "key": "drna-https://www.drna.pr.gov/avisos/solicitud-de-propuestas-para-obtener-servicios-profesionales-para-la-remocion-del-coral-invasor-xenia-umbellata-de-varios-parchos-en-el-area-de-la-parguera/",
+      "label": "SOLICITUD DE PROPUESTAS PARA OBTENER SERVICIOS PROFESIONALES PARA LA REMOCIÓN DEL CORAL INVASOR, XENIA UMBELLATA, DE VARIOS PARCHOS EN EL ÁREA DE LA PARGUERA.",
+      "source_updated": "2026-10-23T13:11:31+00:00",
+      "source_url": "https://www.drna.pr.gov/avisos/solicitud-de-propuestas-para-obtener-servicios-profesionales-para-la-remocion-del-coral-invasor-xenia-umbellata-de-varios-parchos-en-el-area-de-la-parguera/",
+      "status": "notice",
+      "status_text_original": "SOLICITUD DE PROPUESTAS PARA OBTENER SERVICIOS PROFESIONALES PARA LA REMOCIÓN DEL CORAL INVASOR, XENIA UMBELLATA, DE VARIOS PARCHOS EN EL ÁREA DE LA PARGUERA."
+    },
+    {
+      "extra": {},
+      "key": "drna-https://www.drna.pr.gov/avisos/borradsolicitud-de-propuestas-para-obtener-servicios-profesionales-liderados-por-un-biologo-marino-para-la-implementacion-del-proyecto-titulado-giant-barrel-sponge-xestospongia-muta-nursery-and-tra/",
+      "label": "BorradSOLICITUD DE PROPUESTAS PARA OBTENER SERVICIOS PROFESIONALES LIDERADOS POR UN BIÓLOGO MARINO PARA LA IMPLEMENTACIÓN DEL PROYECTO TITULADO: GIANT BARREL SPONGE, XESTOSPONGIA MUTA, NURSERY AND TRANSLOCATIONS AS A NATURAL ENHANCEMENT OF WATER QUALITY FOR CORALS IN THE LA PARGUERA NATURAL RESERVE, SOUTHWEST PUERTO RICOor automático",
+      "source_updated": "2026-10-14T15:22:55+00:00",
+      "source_url": "https://www.drna.pr.gov/avisos/borradsolicitud-de-propuestas-para-obtener-servicios-profesionales-liderados-por-un-biologo-marino-para-la-implementacion-del-proyecto-titulado-giant-barrel-sponge-xestospongia-muta-nursery-and-tra/",
+      "status": "notice",
+      "status_text_original": "BorradSOLICITUD DE PROPUESTAS PARA OBTENER SERVICIOS PROFESIONALES LIDERADOS POR UN BIÓLOGO MARINO PARA LA IMPLEMENTACIÓN DEL PROYECTO TITULADO: GIANT BARREL SPONGE, XESTOSPONGIA MUTA, NURSERY AND TRANSLOCATIONS AS A NATURAL ENHANCEMENT OF WATER QUALITY FOR CORALS IN THE LA PARGUERA NATURAL RESERVE, SOUTHWEST PUERTO RICOor automático"
+    },
+    {
+      "extra": {
+        "method": "Meeus ch.49; approximate (within several minutes); AST UTC−4"
+      },
+      "key": "moon-2026-12-08 20:53 AST",
+      "label": "new moon",
+      "source_updated": null,
+      "source_url": "https://aa.usno.navy.mil/data/MoonPhases",
+      "status": "computed",
+      "status_text_original": "2026-12-08 20:53 AST"
+    },
+    {
+      "extra": {
+        "method": "Meeus ch.49; approximate (within several minutes); AST UTC−4"
+      },
+      "key": "moon-2026-12-23 21:29 AST",
+      "label": "full moon",
+      "source_updated": null,
+      "source_url": "https://aa.usno.navy.mil/data/MoonPhases",
+      "status": "computed",
+      "status_text_original": "2026-12-23 21:29 AST"
+    },
+    {
+      "extra": {
+        "method": "Meeus ch.49; approximate (within several minutes); AST UTC−4"
+      },
+      "key": "moon-2027-01-07 16:25 AST",
+      "label": "new moon",
+      "source_updated": null,
+      "source_url": "https://aa.usno.navy.mil/data/MoonPhases",
+      "status": "computed",
+      "status_text_original": "2027-01-07 16:25 AST"
+    },
+    {
+      "extra": {
+        "method": "Meeus ch.49; approximate (within several minutes); AST UTC−4"
+      },
+      "key": "moon-2027-01-22 08:18 AST",
+      "label": "full moon",
+      "source_updated": null,
+      "source_url": "https://aa.usno.navy.mil/data/MoonPhases",
+      "status": "computed",
+      "status_text_original": "2027-01-22 08:18 AST"
+    },
+    {
+      "extra": {
+        "method": "Meeus ch.49; approximate (within several minutes); AST UTC−4"
+      },
+      "key": "moon-2027-02-06 11:57 AST",
+      "label": "new moon",
+      "source_updated": null,
+      "source_url": "https://aa.usno.navy.mil/data/MoonPhases",
+      "status": "computed",
+      "status_text_original": "2027-02-06 11:57 AST"
+    }
+  ],
+  "licence": "Upstream terms apply; no licence asserted",
+  "sources": [
+    "https://www.fs.usda.gov/r08/elyunque/alerts",
+    "https://www.fs.usda.gov/r08/elyunque/conditions",
+    "https://www.recreation.gov/api/search?q=El%20Yunque",
+    "https://www.recreation.gov/api/ticket/facility/300017",
+    "https://www.drna.pr.gov/cat/avisos/feed/"
+  ],
+  "stale": false
+}

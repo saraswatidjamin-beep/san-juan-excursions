@@ -1,7 +1,7 @@
 {
   "attribution": "US Forest Service, Recreation.gov, Puerto Rico DRNA; lunar phases computed locally (Meeus)",
-  "checked_at": "2026-12-08T16:52:13+00:00",
-  "date_modified": "2026-12-08T16:52:13+00:00",
+  "checked_at": "2026-12-09T05:00:50+00:00",
+  "date_modified": "2026-12-09T05:00:50+00:00",
   "items": [
     {
       "extra": {},
@@ -103,17 +103,6 @@
       "source_url": "https://www.drna.pr.gov/avisos/borradsolicitud-de-propuestas-para-obtener-servicios-profesionales-liderados-por-un-biologo-marino-para-la-implementacion-del-proyecto-titulado-giant-barrel-sponge-xestospongia-muta-nursery-and-tra/",
       "status": "notice",
       "status_text_original": "BorradSOLICITUD DE PROPUESTAS PARA OBTENER SERVICIOS PROFESIONALES LIDERADOS POR UN BIÓLOGO MARINO PARA LA IMPLEMENTACIÓN DEL PROYECTO TITULADO: GIANT BARREL SPONGE, XESTOSPONGIA MUTA, NURSERY AND TRANSLOCATIONS AS A NATURAL ENHANCEMENT OF WATER QUALITY FOR CORALS IN THE LA PARGUERA NATURAL RESERVE, SOUTHWEST PUERTO RICOor automático"
-    },
-    {
-      "extra": {
-        "method": "Meeus ch.49; approximate (within several minutes); AST UTC−4"
-      },
-      "key": "moon-2026-12-08 20:53 AST",
-      "label": "new moon",
-      "source_updated": null,
-      "source_url": "https://aa.usno.navy.mil/data/MoonPhases",
-      "status": "computed",
-      "status_text_original": "2026-12-08 20:53 AST"
     },
     {
       "extra": {

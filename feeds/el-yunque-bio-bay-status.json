@@ -1,8 +1,17 @@
 {
   "attribution": "US Forest Service, Recreation.gov, Puerto Rico DRNA; lunar phases computed locally (Meeus)",
-  "checked_at": "2026-12-10T05:17:50+00:00",
-  "date_modified": "2026-12-09T05:00:50+00:00",
+  "checked_at": "2026-12-10T17:27:08+00:00",
+  "date_modified": "2026-12-10T17:27:08+00:00",
   "items": [
+    {
+      "extra": {},
+      "key": "road-191-n-closures-and-delays-dec-16",
+      "label": "Road 191 N Closures and Delays Dec. 16",
+      "source_updated": "2026-12-10",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/road-191-n-closures-and-delays-dec-16",
+      "status": "listed_alert",
+      "status_text_original": "On December 16, 2026 we will be implementing a one-day closure to repave a section of the PR 191 North between kilometer markers 7.9 and 8.0. Please refer to the map for details regarding the affected areas.Effects of this closure:• The La Coca entrance station will close at 11:00 a.m. to prevent…"
+    },
     {
       "extra": {},
       "key": "mt-britton-tower-closure",

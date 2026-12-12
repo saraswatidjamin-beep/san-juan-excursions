@@ -1,7 +1,7 @@
 {
   "attribution": "US Forest Service, Recreation.gov, Puerto Rico DRNA; lunar phases computed locally (Meeus)",
-  "checked_at": "2026-12-11T17:43:07+00:00",
-  "date_modified": "2026-12-10T17:27:08+00:00",
+  "checked_at": "2026-12-12T23:50:06+00:00",
+  "date_modified": "2026-12-12T23:50:06+00:00",
   "items": [
     {
       "extra": {},
@@ -55,7 +55,7 @@
       "source_updated": "2023-03-15",
       "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/forest-trails-status",
       "status": "listed_alert",
-      "status_text_original": "The following trails remain closed:La Mina TrailBig Tree TrailUpper El Yunque Trail Upper Mt. Britton Trail Mt. Britton Spur"
+      "status_text_original": "The following trails remain closed: La Mina TrailBig Tree TrailUpper El Yunque Trail Upper Mt. Britton Trail Mt. Britton Spur"
     },
     {
       "extra": {},

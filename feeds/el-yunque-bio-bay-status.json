@@ -1,16 +1,25 @@
 {
   "attribution": "US Forest Service, Recreation.gov, Puerto Rico DRNA; lunar phases computed locally (Meeus)",
-  "checked_at": "2026-12-14T00:18:25+00:00",
-  "date_modified": "2026-12-12T23:50:06+00:00",
+  "checked_at": "2026-12-15T00:36:16+00:00",
+  "date_modified": "2026-12-15T00:36:16+00:00",
   "items": [
     {
       "extra": {},
-      "key": "road-191-n-closures-and-delays-dec-16",
-      "label": "Road 191 N Closures and Delays Dec. 16",
-      "source_updated": "2026-12-10",
-      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/road-191-n-closures-and-delays-dec-16",
+      "key": "holiday-hours-and-closures",
+      "label": "Holiday Hours and Closures",
+      "source_updated": "2026-12-14",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/holiday-hours-and-closures",
       "status": "listed_alert",
-      "status_text_original": "On December 16, 2026 we will be implementing a one-day closure to repave a section of the PR 191 North between kilometer markers 7.9 and 8.0. Please refer to the map for details regarding the affected areas.Effects of this closure:• The La Coca entrance station will close at 11:00 a.m. to prevent…"
+      "status_text_original": "Holiday Hours: Dec. 24, 2026: El Portal Rainforest Center closes at 2 p.m.; La Mina Recreation Area will be open.Dec. 25, 2026: El Portal Rainforest Center and La Mina Recreation Area are closed.Jan. 1, 2027: El Portal Rainforest Center and La Mina Recreation Area are closed.Jan. 6, 2027: El…"
+    },
+    {
+      "extra": {},
+      "key": "road-191-n-delays-dec-17",
+      "label": "Road 191 N Delays Dec. 17",
+      "source_updated": "2026-12-10",
+      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/road-191-n-delays-dec-17",
+      "status": "listed_alert",
+      "status_text_original": "On December 17 - 18, 2026 we will be implementing a repaving project of the PR 191 North, visitors should expect reduced speeds, intermittent delays and heavy traffic. _________Los días 17 y 18 de diciembre de 2026 llevaremos a cabo un proyecto de repavimentación en la PR-191 Norte; los…"
     },
     {
       "extra": {},

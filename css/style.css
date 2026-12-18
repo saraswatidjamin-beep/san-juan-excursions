@@ -266,3 +266,28 @@ main .inline-image > img[src="/images/104842P2_12.jpg"] {
   max-width: 100%;
   height: auto;
 }
+
+/* Top-pick booking box (EARN-P1, 2026-12-18): sits in the top 20% of money pages on mobile */
+.top-pick { border: 2px solid var(--accent, var(--cta, #C94E32)); border-radius: 10px; padding: 1rem 1.1rem; margin: 1.25rem 0 1.5rem; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+.top-pick .top-pick-label { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; margin: 0 0 0.25rem; color: var(--accent, var(--cta, #C94E32)); }
+.top-pick .top-pick-title { font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin: 0 0 0.35rem; }
+.top-pick .top-pick-meta { font-size: 0.9rem; margin: 0 0 0.75rem; opacity: 0.85; }
+.top-pick a.cta, .top-pick a.cta-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.6rem 1.25rem; border-radius: 24px; background: var(--accent, var(--cta, #C94E32)); color: #fff; font-weight: 700; text-decoration: none; width: 100%; max-width: 360px; }
+.top-pick a.cta:hover, .top-pick a.cta-button:hover { filter: brightness(0.92); color: #fff; text-decoration: none; }
+/* Tools: moon planner (SJ) and fee checker (Madeira) */
+.moon-planner, .fee-checker { border: 1px solid rgba(0,0,0,0.12); border-radius: 10px; padding: 1rem; margin: 1rem 0 1.5rem; background: #fff; }
+.mp-form, .fee-form { display: grid; gap: 0.4rem; margin-bottom: 0.75rem; }
+.mp-form select, .fee-form input, .fee-form select { min-height: 44px; font-size: 1rem; padding: 0.3rem 0.5rem; }
+.fee-form fieldset { border: 0; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.3rem; }
+.fee-form .fc-trail { display: flex; gap: 0.5rem; align-items: flex-start; min-height: 32px; }
+.fee-result .fc-total { font-size: 1.1rem; margin-top: 0.5rem; }
+.fee-result .fc-note, .mp-src { font-size: 0.85rem; opacity: 0.85; }
+.moon-grid { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 0.5rem 0; }
+.moon-grid caption { font-weight: 700; text-align: left; padding: 0.25rem 0; }
+.moon-grid th, .moon-grid td { text-align: center; padding: 0.25rem 0; border: 1px solid rgba(0,0,0,0.08); font-size: 0.85rem; }
+.moon-grid td .md { display: block; font-weight: 600; }
+.moon-grid td .ml { display: block; font-size: 0.7rem; }
+.moon-d { background: #1b2a41; color: #fff; }
+.moon-s { background: #8fa3bf; color: #111; }
+.moon-b { background: #f4e7b0; color: #111; }
+.mp-key span { display: inline-block; padding: 0 0.4rem; border-radius: 4px; }

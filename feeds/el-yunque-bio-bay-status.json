@@ -1,7 +1,7 @@
 {
   "attribution": "US Forest Service, Recreation.gov, Puerto Rico DRNA; lunar phases computed locally (Meeus)",
-  "checked_at": "2026-12-17T22:10:04+00:00",
-  "date_modified": "2026-12-16T00:53:32+00:00",
+  "checked_at": "2026-12-19T11:48:22+00:00",
+  "date_modified": "2026-12-19T11:48:22+00:00",
   "items": [
     {
       "extra": {},
@@ -11,15 +11,6 @@
       "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/holiday-hours-and-closures",
       "status": "listed_alert",
       "status_text_original": "Holiday Hours: Dec. 24, 2026: El Portal Rainforest Center closes at 2 p.m.; La Mina Recreation Area will be open.Dec. 25, 2026: El Portal Rainforest Center and La Mina Recreation Area are closed.Jan. 1, 2027: El Portal Rainforest Center and La Mina Recreation Area are closed.Jan. 6, 2027: El…"
-    },
-    {
-      "extra": {},
-      "key": "road-191-n-delays-dec-17",
-      "label": "Road 191 N Delays Dec. 17",
-      "source_updated": "2026-12-10",
-      "source_url": "https://www.fs.usda.gov/r08/elyunque/alerts/road-191-n-delays-dec-17",
-      "status": "listed_alert",
-      "status_text_original": "The paving work originally scheduled for December 16th has been rescheduled for December 17th and 18th.Paving activities in kilometers 5.7 and 6.3 and in the section between kilometers 7.9 and 8.0 can be completed without closing the El Yunque National Forest main recreational corridor or fully…"
     },
     {
       "extra": {},

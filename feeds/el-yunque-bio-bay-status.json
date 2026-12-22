@@ -1,7 +1,7 @@
 {
   "attribution": "US Forest Service, Recreation.gov, Puerto Rico DRNA; lunar phases computed locally (Meeus)",
-  "checked_at": "2026-12-21T19:10:36+00:00",
-  "date_modified": "2026-12-19T11:48:22+00:00",
+  "checked_at": "2026-12-22T08:32:37+00:00",
+  "date_modified": "2026-12-22T08:32:37+00:00",
   "items": [
     {
       "extra": {},
@@ -156,6 +156,17 @@
       "source_url": "https://aa.usno.navy.mil/data/MoonPhases",
       "status": "computed",
       "status_text_original": "2027-02-06 11:57 AST"
+    },
+    {
+      "extra": {
+        "method": "Meeus ch.49; approximate (within several minutes); AST UTC−4"
+      },
+      "key": "moon-2027-02-20 19:24 AST",
+      "label": "full moon",
+      "source_updated": null,
+      "source_url": "https://aa.usno.navy.mil/data/MoonPhases",
+      "status": "computed",
+      "status_text_original": "2027-02-20 19:24 AST"
     }
   ],
   "licence": "Upstream terms apply; no licence asserted",

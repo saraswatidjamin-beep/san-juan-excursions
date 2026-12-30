@@ -267,6 +267,16 @@ main .inline-image > img[src="/images/104842P2_12.jpg"] {
   height: auto;
 }
 
+/* Imageless-page fill (t_97debfbb): exact assets, responsive at every viewport. */
+main .inline-image > img[src="/images/203015P1_1.jpg"],
+main .inline-image > img[src="/images/9266P3_1.jpg"],
+main .inline-image > img[src="/images/171122P18_1.jpg"],
+main .inline-image > img[src="/images/14939P2_1.jpg"],
+main .inline-image > img[src="/images/129723P3_1.jpg"] {
+  max-width: 100%;
+  height: auto;
+}
+
 /* Top-pick booking box (EARN-P1, 2026-12-18): sits in the top 20% of money pages on mobile */
 .top-pick { border: 2px solid var(--accent, var(--cta, #C94E32)); border-radius: 10px; padding: 1rem 1.1rem; margin: 1.25rem 0 1.5rem; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
 .top-pick .top-pick-label { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; margin: 0 0 0.25rem; color: var(--accent, var(--cta, #C94E32)); }

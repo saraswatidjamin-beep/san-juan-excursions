@@ -5,12 +5,12 @@
   "redirects": [
     {
       "source": "/vieques-bio-bay-tour-vs-bioluminescent-bay-n-biobay-san-jua",
-      "destination": "/biobay-tours-buyers-guide-san-juan",
+      "destination": "https://www.san-juan-excursions.com/2-biobay-tours-san-juan",
       "permanent": true
     },
     {
       "source": "/vieques-bio-bay-tour-beach-day-tr-biobay-tour-review",
-      "destination": "/biobay-tours-buyers-guide-san-juan",
+      "destination": "https://www.san-juan-excursions.com/2-biobay-tours-san-juan",
       "permanent": true
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "source": "/elyunque-tours-buyers-guide-san-juan",
-      "destination": "https://www.san-juan-excursions.com/el-yunque-rainforest-tours-buyers-guide-san-juan",
+      "destination": "https://www.san-juan-excursions.com/el-yunque-rainforest-waterslide-tours-san-juan",
       "permanent": true
     },
     {
@@ -56,6 +56,16 @@
     {
       "source": "/puerto-rico-jet-snorkel-with-turtle-water-tour-review",
       "destination": "https://www.san-juan-excursions.com/san-juan-guided-turtle-snorkel-tour-water-tour-review",
+      "statusCode": 301
+    },
+    {
+      "source": "/biobay-tours-buyers-guide-san-juan",
+      "destination": "https://www.san-juan-excursions.com/2-biobay-tours-san-juan",
+      "statusCode": 301
+    },
+    {
+      "source": "/el-yunque-rainforest-tours-buyers-guide-san-juan",
+      "destination": "https://www.san-juan-excursions.com/el-yunque-rainforest-waterslide-tours-san-juan",
       "statusCode": 301
     },
     {
